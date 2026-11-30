@@ -3,11 +3,11 @@
 The HouseholdKit product and legal website, planned for `https://householdkit.app`.
 It is operated by MW Software Solutions (Michael Würthner).
 
-**Status:** drafts, not published. No Cloudflare Pages project exists yet. Each of the
-following needs the owner's separate authorization:
-- creating the Pages project;
-- connecting the domain (a DNS change);
-- deploying.
+**Status:** published on 30 November 2026 (owner decision), on Cloudflare Pages: project
+`householdkit-site`, production branch `main`, domain `householdkit.app`. Every merge to `main`
+deploys. The pages say "Version of 30 November 2026"; change that date when the legal text
+changes. The legal review is pending: the owner accepted the risk for the supervised beta, and
+the review comes before Google Play's closed test.
 
 ## Rules
 
@@ -35,7 +35,7 @@ The PantryFlow app links to the four privacy and deletion URLs from Settings. Do
 - **Build:** framework preset "None", no build command, output directory `site`.
 - **Production branch:** `main`.
 - **Domain:** `householdkit.app`, through the Cloudflare DNS that's already in place. The existing `auth.householdkit.app` email records stay untouched.
-- **Security features:** keep features that set cookies (for example Bot Fight Mode) off for this site.
+- **Security features:** keep features that set cookies (for example Bot Fight Mode) off for this site. Keep **Email Address Obfuscation** off: it rewrites the email addresses and adds a script, which the site's security policy blocks, so visitors would see "[email protected]" (found and switched off on 2026-11-30).
 
 ## Checks
 
@@ -44,10 +44,8 @@ The PantryFlow app links to the four privacy and deletion URLs from Settings. Do
   - relative links and anchors resolve;
   - no script, iframe, image or import is used;
   - nothing is loaded from outside, except `mailto:` and `tel:` links.
-- **Before publication:**
-  - fill or remove every highlighted placeholder (`class="placeholder"`);
-  - remove the draft box (`class="draft"`) and the `noindex` line from every page;
-  - set the publication date.
+- **Published pages carry no draft box, no `noindex` and no placeholder;** the checker reports any of them.
+- **When the legal text changes:** update the date and keep the PantryFlow B5 records in step.
 - **After each deployment:**
   - all URLs return HTTP 200 in the right language;
   - no response carries `Set-Cookie`;

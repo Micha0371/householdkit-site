@@ -1,6 +1,6 @@
 // Check the site: relative links and anchors resolve, no external resources,
 // every page has lang, viewport, charset and title. Usage: node tools/check-site.cjs site
-// While the pages are drafts, every page must also carry the draft box and noindex.
+// Published pages must carry no draft box, no noindex and no placeholder.
 const fs = require('node:fs');
 const path = require('node:path');
 
@@ -20,10 +20,13 @@ const ids = (html) => new Set([...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m
 
 for (const page of pages) {
   const html = fs.readFileSync(page, 'utf8');
-  for (const need of ['<html lang="', '<meta charset="utf-8">', 'name="viewport"', '<title>', 'class="draft"', 'noindex']) {
+  for (const need of ['<html lang="', '<meta charset="utf-8">', 'name="viewport"', '<title>']) {
     if (!html.includes(need)) report(page, `missing ${need}`);
   }
   if (/<script|<iframe|<img|@import|url\(/i.test(html)) report(page, 'script, iframe, image or import found');
+  for (const marker of ['class="draft"', 'noindex', 'class="placeholder"']) {
+    if (html.includes(marker)) report(page, `draft marker left: ${marker}`);
+  }
   for (const m of html.matchAll(/\s(href|src)="([^"]+)"/g)) {
     const ref = m[2];
     if (ref.startsWith('mailto:') || /^tel:\+\d+$/.test(ref)) continue;
