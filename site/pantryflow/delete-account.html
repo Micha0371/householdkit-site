@@ -16,13 +16,20 @@
     <h1>Delete your PantryFlow account</h1>
     <p class="meta">PantryFlow, by MW Softworks (Michael Würthner, MW Software Solutions).</p>
 
-    <h2 id="request">How to request deletion</h2>
+    <h2 id="in-app">Delete your account in the app</h2>
+    <div class="card">
+      <p>From app version <strong>0.1.4</strong>: open <strong>Settings</strong>, then under <strong>Account</strong> tap <strong>"Delete account in the app"</strong>. Read the notice and confirm with your password.</p>
+      <p>Your account, your household and your pantry and shopping lists are deleted straight away, and this device is signed out. Other devices where you are signed in lose access within an hour; they keep any offline copy until they reconnect.</p>
+      <p>If the app says your account can't be deleted there, or you can't sign in, request the deletion by email instead.</p>
+    </div>
+
+    <h2 id="request">How to request deletion by email</h2>
     <div class="card">
       <p>Email <a href="mailto:contact@mwsoftworks.com?subject=Delete%20my%20PantryFlow%20account">contact@mwsoftworks.com</a> from the email address you registered with, with the subject <strong>"Delete my PantryFlow account"</strong>.</p>
       <p>You don't need the app or a working password for this. If you no longer have access to that address, write to us anyway; we will ask how we can confirm the account is yours.</p>
     </div>
 
-    <h2 id="steps">What happens next</h2>
+    <h2 id="steps">What happens after an email request</h2>
     <ol>
       <li>We reply to your registered address within <strong>3 days</strong> and ask you to confirm the request.</li>
       <li>After your confirmation, we delete your account with your profile, your household, your pantry items and your shopping list.</li>
@@ -36,6 +43,7 @@
       <li><strong>Technical logs of our hosting provider</strong> (Supabase), such as sign-in events and IP addresses: kept for about one day.</li>
       <li><strong>Sign-in flow records</strong> in the app's database, created when you register. If you confirm your email address in the app on your phone, the record is removed straight away. If the confirmation link was opened elsewhere, for example on a computer, or not at all, the record remains while your account exists. After your account is deleted, an hourly cleanup normally removes it within about an hour. It holds a random identifier of your account and timestamps, not your email address.</li>
       <li><strong>Records of the emails we sent you</strong> (Resend): deleted after 30 days.</li>
+      <li><strong>Deletion records:</strong> when a deletion is started, in the app or by us after an email request, our system sends us short emails that record it and its outcome. They hold a random identifier of your account and of the deletion request, not your email address or anything from your household. We keep them for 30 days after the outcome is recorded; if the outcome is not clear yet, until we have checked it.</li>
       <li><strong>Crash reports</strong> (Sentry): they are not linked to your account, so we cannot find or delete yours; the service deletes them after at most 90 days.</li>
       <li><strong>Our correspondence about your request:</strong> kept for 90 days after the request is closed, then deleted, unless a legal obligation requires us to keep it longer.</li>
     </ul>

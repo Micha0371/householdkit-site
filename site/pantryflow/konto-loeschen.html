@@ -16,13 +16,20 @@
     <h1>PantryFlow-Konto löschen</h1>
     <p class="meta">PantryFlow, von MW Softworks (Michael Würthner, MW Software Solutions).</p>
 
-    <h2 id="anfrage">So beantragst du die Löschung</h2>
+    <h2 id="in-der-app">Konto in der App löschen</h2>
+    <div class="card">
+      <p>Ab App-Version <strong>0.1.4</strong>: Öffne die <strong>Einstellungen</strong> und tippe unter <strong>Konto</strong> auf <strong>„Konto in der App löschen“</strong>. Lies den Hinweis und bestätige mit deinem Passwort.</p>
+      <p>Dein Konto, dein Haushalt sowie deine Vorrats- und Einkaufslisten werden sofort gelöscht, und dieses Gerät wird abgemeldet. Andere Geräte, auf denen du angemeldet bist, verlieren innerhalb einer Stunde den Zugriff; eine Offline-Kopie bleibt dort erhalten, bis sie wieder online sind.</p>
+      <p>Sagt die App, dass dein Konto dort nicht gelöscht werden kann, oder kannst du dich nicht anmelden, beantrage die Löschung stattdessen per E-Mail.</p>
+    </div>
+
+    <h2 id="anfrage">So beantragst du die Löschung per E-Mail</h2>
     <div class="card">
       <p>Schreib an <a href="mailto:contact@mwsoftworks.com?subject=PantryFlow-Konto%20l%C3%B6schen">contact@mwsoftworks.com</a> von der E-Mail-Adresse, mit der du dich registriert hast, mit dem Betreff <strong>„PantryFlow-Konto löschen“</strong>.</p>
       <p>Dafür brauchst du weder die App noch ein funktionierendes Passwort. Wenn du keinen Zugriff mehr auf diese Adresse hast, schreib uns trotzdem; wir fragen dann, wie wir bestätigen können, dass es dein Konto ist.</p>
     </div>
 
-    <h2 id="ablauf">Wie es weitergeht</h2>
+    <h2 id="ablauf">Wie es nach einer E-Mail-Anfrage weitergeht</h2>
     <ol>
       <li>Wir antworten innerhalb von <strong>3 Tagen</strong> an deine registrierte Adresse und bitten dich, die Anfrage zu bestätigen.</li>
       <li>Nach deiner Bestätigung löschen wir dein Konto mit deinem Profil, deinem Haushalt, deinen Vorräten und deiner Einkaufsliste.</li>
@@ -36,6 +43,7 @@
       <li><strong>Technische Protokolle unseres Hosting-Anbieters</strong> (Supabase), etwa Anmeldeereignisse und IP-Adressen: etwa einen Tag.</li>
       <li><strong>Aufzeichnungen über Anmeldevorgänge</strong> in der Datenbank der App, entstanden bei der Registrierung. Bestätigst du deine E-Mail-Adresse in der App auf deinem Handy, wird die Aufzeichnung sofort entfernt. Wurde der Bestätigungslink woanders geöffnet, etwa am Computer, oder gar nicht, bleibt sie bestehen, solange dein Konto besteht. Nach der Löschung deines Kontos wird sie normalerweise durch eine stündliche Bereinigung innerhalb von etwa einer Stunde entfernt. Sie enthält eine zufällige Kennung deines Kontos und Zeitangaben, nicht deine E-Mail-Adresse.</li>
       <li><strong>Aufzeichnungen über die E-Mails, die wir dir geschickt haben</strong> (Resend): werden nach 30 Tagen gelöscht.</li>
+      <li><strong>Löschaufzeichnungen:</strong> Wird eine Löschung gestartet, in der App oder von uns nach einer E-Mail-Anfrage, schickt uns unser System kurze E-Mails, die sie und ihr Ergebnis festhalten. Sie enthalten eine zufällige Kennung deines Kontos und der Löschanfrage, nicht deine E-Mail-Adresse und nichts aus deinem Haushalt. Wir bewahren sie 30 Tage auf, nachdem das Ergebnis festgehalten ist; ist das Ergebnis noch unklar, bis wir es geprüft haben.</li>
       <li><strong>Absturzberichte</strong> (Sentry): Sie sind nicht mit deinem Konto verknüpft, daher können wir deine nicht finden oder löschen; der Dienst löscht sie nach höchstens 90 Tagen.</li>
       <li><strong>Unser Schriftverkehr zu deiner Anfrage:</strong> wird 90 Tage nach Abschluss der Anfrage aufbewahrt und dann gelöscht, sofern uns keine gesetzliche Pflicht zu längerer Aufbewahrung trifft.</li>
     </ul>
