@@ -5,8 +5,8 @@ It is operated by MW Software Solutions (Michael Würthner).
 
 **Status:** published on 30 November 2026 (owner decision), on Cloudflare Pages: project
 `householdkit-site`, production branch `main`, domain `householdkit.app`. Every merge to `main`
-deploys. The privacy pages say "Version of 2 December 2026" (corrected permission list for app
-0.1.1); change that date when the legal text changes. The legal review is pending: the owner accepted the risk for the supervised beta, and
+deploys. The privacy pages carry the date of their last legal-text change ("Version of …",
+"Stand: …"); change it when the legal text changes. The legal review is pending: the owner accepted the risk for the supervised beta, and
 the review comes before Google Play's closed test.
 
 ## Rules
